@@ -43,3 +43,18 @@ External credibility depends on the **selection rule**: what is published is cho
 | Standards and versions | Against what, still current? |
 | Steering | Roles, risks, stop criteria, reports, registers |
 | Predictions | Did it come true? Calibration of stated confidence |
+
+## On GitHub
+
+Only states are recorded, so only what has a stable value is kept as a record.
+
+| State | Record on GitHub |
+|---|---|
+| Version of the audited object | release tag and commit hash named in the report (version anchor) |
+| Plan | file in the repository, committed before the run |
+| Result of a run | report file, committed after the run, never overwritten |
+| Finding, recommendation, response | register entry (append-only file); an issue may serve as the open channel, but the state is recorded in the register |
+| "Open since" | register entry with date |
+| Run that stopped | report with run state "run and stopped" |
+
+Discussions, pull requests and automated runs are processes. They can be used, but only the states they leave count as records.

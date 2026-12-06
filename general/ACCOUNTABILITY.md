@@ -14,6 +14,14 @@ calls for action        plan and carry out                                  pres
 - **Accountability** is what this produces. It is not planned or run; it is brought about and then found, or not found, when checked. `CHECKLIST.md` is the check of this state.
 - **Credibility** is what others attribute to a system in this state. It is the result and cannot be claimed.
 
+## Why states
+
+Only states can be stored, because only a state has one well-defined value at a given version. A process can hang, fail or abort; before it ends it has no defined value. A process is therefore known only through the states around it: before, after, and the point where it stopped. A stop is itself a well-defined state ("stopped at X, reason Y").
+
+- **Accountability can be demanded only for states:** not of a run, but of the bearer for the state the run left behind. The trail is a sequence of states.
+- **An unanswered recommendation is a state** ("open since <date>"), even if the process of answering never ran.
+- **A result counts as a state only when the run has ended and was recorded.**
+
 ## Elements
 
 **Account** (what was done and why) · **addressee** (to whom) · **evidence** (how it can be checked) · **consequence** (what follows, including correction).

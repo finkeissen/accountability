@@ -23,11 +23,11 @@ Not examined: what was left out, and why
 Examined: <what>
 Procedure: <how>
 Version: <which>
-Result: nothing found
+Run state: not run | run and stopped (where, why) | run, nothing found
 Not examined: <what was not covered>
 ```
 
-A null report differs from silence. Without it, an empty result cannot be told from an unchecked object.
+"Nothing to see" can mean three different states. The run state tells them apart: **not run**, **run and stopped**, **run, nothing found**. Without it, an empty result cannot be told from an unchecked or an aborted object, and the process stays invisible.
 
 ## Rules
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-06 (eighth push)
+- general: "Why states", run state in the null report, mapping of states to GitHub records.
+
 ## 2026-12-06 (seventh push)
 - README: pipeline as states, processes in the application layers.
 

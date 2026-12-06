@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-06 (fifth push)
+- `general/ACCOUNTABILITY.md` and `README.md`: accountability described as a state; sequence stance, action, state.
+
 ## 2026-12-06 (fourth push)
 - Added `BINDING.md`: step-by-step binding of all elements to a context.
 

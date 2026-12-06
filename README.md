@@ -1,6 +1,6 @@
 # Accountability
 
-General knowledge on **accountability** and **quality management**: what it means to give account for what was done, what was left undone and what was left unsaid, and how a whole system can be kept under management without compulsion.
+General knowledge on **accountability**: the state of a system that is answerable for what it did, left undone and left unsaid. Sincerity calls for action; quality management and audit are that action; accountability is the state they produce, and credibility is what others attribute to it.
 
 Status: **draft.** Definitions and structure only. Nothing here is calibrated or binding. Thresholds are hypotheses.
 

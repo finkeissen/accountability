@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-06 (seventh push)
+- README: pipeline as states, processes in the application layers.
+
 ## 2026-12-06 (sixth push)
 - Consistency check: position stated as Step 6; NOTICE and STATUS aligned with the licence overview; action sequence aligned with the overview.
 

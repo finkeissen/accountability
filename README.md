@@ -4,6 +4,10 @@ General knowledge on **accountability**: the state of a system that is answerabl
 
 Status: **draft.** Definitions and structure only. Nothing here is calibrated or binding. Thresholds are hypotheses.
 
+## States and processes
+
+The pipeline consists of **states**: roles, rules, governance, standards, plans, and the results of runs. A process is the running itself (allocating, weighing, deciding, executing), and it belongs to the application layers (`invest`). Everything in this repository is a state: what holds, and what came out. A written procedure is a rule, hence a state; only carrying it out is a process. The plan is fixed before a run; the result of the run is a new state.
+
 ## Structure
 
 | Folder | Content | State |

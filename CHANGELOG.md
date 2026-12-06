@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-06 (fourth push)
+- Added `BINDING.md`: step-by-step binding of all elements to a context.
+
 ## 2026-12-06 (third push)
 - Folder `programme/` renamed to `program/`, spelling aligned with `research-program`.
 

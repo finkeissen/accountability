@@ -12,7 +12,7 @@ Status: **draft.** Definitions and structure only. Nothing here is calibrated or
 | [`program/`](program/) | What the research program adds to the general frame (concepts only, no implementation detail) | base file only |
 | [`results/`](results/) | Results and reports | base file only, content to be clarified |
 
-[`PUBLICATION.md`](PUBLICATION.md) states what is published and what is blocked, with reasons.
+[`BINDING.md`](BINDING.md) records how far each element is bound to a context (flow: `general/` received knowledge → `program/` bound and admitted). [`PUBLICATION.md`](PUBLICATION.md) states what is published and what is blocked, with reasons.
 
 ## Position
 

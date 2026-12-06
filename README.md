@@ -9,7 +9,7 @@ Status: **draft.** Definitions and structure only. Nothing here is calibrated or
 | Folder | Content | State |
 |---|---|---|
 | [`general/`](general/) | General knowledge: concept, definitions, quality dimensions, mechanisms, business and economics frame, standards, measures, decision record | first version |
-| [`programme/`](programme/) | What the research programme adds to the general frame (concepts only, no implementation detail) | base file only |
+| [`program/`](program/) | What the research program adds to the general frame (concepts only, no implementation detail) | base file only |
 | [`results/`](results/) | Results and reports | base file only, content to be clarified |
 
 [`PUBLICATION.md`](PUBLICATION.md) states what is published and what is blocked, with reasons.

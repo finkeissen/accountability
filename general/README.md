@@ -1,6 +1,6 @@
 # general — general knowledge
 
-Textbook-level concepts that stand without the research programme. Literature references still to be added.
+Textbook-level concepts that stand without the research program. Literature references still to be added.
 
 | File | Content |
 |---|---|

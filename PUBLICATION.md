@@ -4,7 +4,7 @@ Status: draft · Decision on every entry: author.
 
 ## Principle
 
-- Three folders: `general/` (general knowledge, public by default). `programme/` and `results/` are public **unless** an entry is on the block list. Blocking needs a reason.
+- Three folders: `general/` (general knowledge, public by default). `program/` and `results/` are public **unless** an entry is on the block list. Blocking needs a reason.
 - **A block is declared, not silent.** A blocked element appears here with its reason class. The content stays out, the gap stays visible.
 - Each block has a review date or a release condition.
 - Nothing about the technical implementation of the pipeline is published here (kept outside this repo).
@@ -25,7 +25,7 @@ Status: draft · Decision on every entry: author.
 
 | Element | Class | Reason in one line | Release condition / review date | Decided by | Date |
 |---|---|---|---|---|---|
-| `programme/` (all content except README) | U, A, R | Derived from unpublished book drafts and working notes; not general knowledge; kept out of this repository | Author decides per file; publish only with confidence marks and without book quotes | open | — |
+| `program/` (all content except README) | U, A, R | Derived from unpublished book drafts and working notes; not general knowledge; kept out of this repository | Author decides per file; publish only with confidence marks and without book quotes | open | — |
 | `results/` | — | Empty; nothing to publish | Content to be clarified | — | — |
 
 ## Rules

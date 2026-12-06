@@ -1,8 +1,11 @@
 # Changelog
 
+## 2026-12-06 (third push)
+- Folder `programme/` renamed to `program/`, spelling aligned with `research-program`.
+
 ## 2026-12-06 (second push)
 - `general/`: added RECOMMENDATIONS, REPORT_TEMPLATE, CHECKLIST, EXAMPLE, REFERENCES; STANDARDS updated with reported editions; ECONOMICS linked to references.
 
 ## 2026-12-06
-- Initial structure: `general/`, `programme/`, `results/`, `PUBLICATION.md`.
-- Licence zones: `general/` CC BY-NC-SA 4.0; `programme/`, `results/` all rights reserved.
+- Initial structure: `general/`, `program/`, `results/`, `PUBLICATION.md`.
+- Licence zones: `general/` CC BY-NC-SA 4.0; `program/`, `results/` all rights reserved.

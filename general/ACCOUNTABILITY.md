@@ -5,12 +5,12 @@
 ## Stance, action, state
 
 ```
-Sincerity (stance)  →  quality management, audit, investment (action)  →  accountability (state)
+Sincerity (stance)  →  quality management and audit (action)  →  accountability (state)
 calls for action        plan and carry out                                  present or absent
 ```
 
 - **Sincerity** is the stance that calls for action: to see what is, to decide what shall become, to answer for it.
-- **Quality management and audit** are the action. They have a plan (requirements, standards, expected findings) and an execution (runs, findings, reports). The plan is fixed before the result is known.
+- **Quality management and audit** are the action; how much effort goes where is an investment decision. They have a plan (requirements, standards, expected findings) and an execution (runs, findings, reports). The plan is fixed before the result is known.
 - **Accountability** is what this produces. It is not planned or run; it is brought about and then found, or not found, when checked. `CHECKLIST.md` is the check of this state.
 - **Credibility** is what others attribute to a system in this state. It is the result and cannot be claimed.
 

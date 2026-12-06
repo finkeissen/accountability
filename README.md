@@ -16,6 +16,6 @@ Status: **draft.** Definitions and structure only. Nothing here is calibrated or
 
 ## Position
 
-This repository sits beside the pipeline `legacy → research-program → mms → matrix → hypotheses → predictions` and its application layers. It does not write into any of them and has no access to them. It works only on what they publish. Its only effect is the recommendation and the answer to it.
+This repository is Step 6 of the pipeline `legacy → research-program → mms → matrix → hypotheses → predictions` (see the [overview](https://github.com/finkeissen/finkeissen)). It looks at the pipeline from outside: it does not write into any step and has no access to them. It works only on what they publish. Its only effect is the recommendation and the answer to it.
 
 Neighbouring repositories: [research-program](https://github.com/finkeissen/research-program) · [predictions](https://github.com/finkeissen/predictions) · [invest](https://github.com/finkeissen/invest)

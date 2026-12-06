@@ -1,0 +1,30 @@
+# secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets/
+config.local.*
+
+# personal data and mail content (see PUBLICATION.md, class P)
+private/
+mail/
+*.eml
+*.mbox
+
+# blocked material (see PUBLICATION.md); keep blocked content out of the repo
+blocked/
+
+# working files
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# internal, pipeline-specific working material (kept locally, not published)
+_intern/

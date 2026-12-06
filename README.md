@@ -1,0 +1,21 @@
+# Accountability
+
+General knowledge on **accountability** and **quality management**: what it means to give account for what was done, what was left undone and what was left unsaid, and how a whole system can be kept under management without compulsion.
+
+Status: **draft.** Definitions and structure only. Nothing here is calibrated or binding. Thresholds are hypotheses.
+
+## Structure
+
+| Folder | Content | State |
+|---|---|---|
+| [`general/`](general/) | General knowledge: concept, definitions, quality dimensions, mechanisms, business and economics frame, standards, measures, decision record | first version |
+| [`programme/`](programme/) | What the research programme adds to the general frame (concepts only, no implementation detail) | base file only |
+| [`results/`](results/) | Results and reports | base file only, content to be clarified |
+
+[`PUBLICATION.md`](PUBLICATION.md) states what is published and what is blocked, with reasons.
+
+## Position
+
+This repository sits beside the pipeline `legacy → research-program → mms → matrix → hypotheses → predictions` and its application layers. It does not write into any of them and has no access to them. It works only on what they publish. Its only effect is the recommendation and the answer to it.
+
+Neighbouring repositories: [research-program](https://github.com/finkeissen/research-program) · [predictions](https://github.com/finkeissen/predictions) · [invest](https://github.com/finkeissen/invest)

@@ -1,7 +1,7 @@
 # Business and economics frame
 
 Textbook concepts that justify where, how much and how openly to check. Frame, not rulebook.
-**Source status:** written from general background knowledge; literature references are still to be added and checked before this file is relied on.
+**Source status:** written from general background knowledge. Literature in [`REFERENCES.md`](REFERENCES.md); so far only bibliographic data are confirmed for part of it, so no statement here is backed by a source yet.
 
 | Concept | Use in quality management and accountability |
 |---|---|
@@ -19,3 +19,19 @@ Textbook concepts that justify where, how much and how openly to check. Frame, n
 | Proportionality | effort must match risk; a small operation cannot carry large-company overhead |
 | Audit, compliance, governance, liability | procedures and duties around rule adherence, oversight and answerability |
 | Transparency, trust, incentives | conditions under which accountability works or fails |
+
+## Where to look (bibliographic data confirmed, see `REFERENCES.md`)
+
+| Concept | Entries |
+|---|---|
+| Principal–agent | R1, R2 |
+| Signalling | R3 |
+| Transaction cost | R4 |
+| Accountability | R5, R17 |
+| Error culture | R6, R16 |
+| Goodhart's law | R7 |
+| Diffusion of responsibility | R8 |
+| Calibration of probability statements | R9 |
+| Evidence grading | R10 |
+| Reproducibility, reporting bias | R11, R12, R15 |
+| Audit and governance | R13, R14 |

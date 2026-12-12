@@ -1,5 +1,8 @@
 # Accountability
 
+> **Finkeissen Research Program — Step 6: Accountability.** The state of a system that is answerable for what it did, left undone and left unsaid: quality management and audit.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [predictions](https://github.com/finkeissen/predictions)
+
 General knowledge on **accountability**: the state of a system that is answerable for what it did, left undone and left unsaid. Sincerity calls for action; quality management and audit are that action; accountability is the state they produce, and credibility is what others attribute to it.
 
 Status: **draft.** Definitions and structure only. Nothing here is calibrated or binding. Thresholds are hypotheses.

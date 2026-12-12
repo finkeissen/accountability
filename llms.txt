@@ -1,0 +1,12 @@
+# Accountability
+
+> Accountability as a state: answerable systems. An addressee, a named
+> bearer, a trail, and an answer to every recommendation. Quality
+> management and audit as the action behind it.
+
+Machine notes: related repositories — research-program (theory),
+mms (governance), matrix (structure). This repository is a draft.
+License: see README (License section).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/
